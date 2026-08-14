@@ -1,0 +1,74 @@
+# website
+<html>
+<head>
+    <title>GertaLova - Gerttie Ngoyi</title>
+    <style>
+        body {
+            background-color: pink;
+            text-align: center;
+            font-family: Arial;
+            padding: 30px;
+        }
+        h1 {
+            color: purple;
+            font-size: 40px;
+        }
+        img {
+            border-radius: 50%;
+            border: 5px solid purple;
+            width: 300px;
+            margin: 20px 0;
+        }
+        .bio {
+            color: #333;
+            font-size: 18px;
+            max-width: 500px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+        .links a {
+            color: purple;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .links a:hover {
+            text-decoration: underline;
+        }
+        .button {
+            background-color: purple;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .button:hover {
+            background-color: #6a0dad;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to GertaLova</h1>
+
+    <img src="me.jpg" alt="Gerttie Ngoyi">
+
+    <p class="bio">
+        Hi! I'm Gerttie Ngoyi and this is my first website. 
+        I love creating things and learning new skills! 
+        Welcome to my little corner of the internet 💜
+    </p>
+
+    <div class="links">
+        <a href="https://instagram.com/gerttie.ngoyi" target="_blank">Instagram</a> | 
+        <a href="https://tiktok.com/@gerttie.ngoyi" target="_blank">TikTok</a> | 
+        <a href="https://facebook.com/gerttie.ngoyi" target="_blank">Facebook</a>
+    </div>
+
+    <a href="#bio" class="button">Click Me</a>
+
+</body>
+</html>
